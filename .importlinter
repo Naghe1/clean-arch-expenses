@@ -1,0 +1,11 @@
+[importlinter]
+root_package = src
+
+[importlinter:contract:1]
+name = Clean Architecture Layers
+type = layers
+layers =
+    src.infrastructure
+    src.adapters
+    src.application
+    src.domain
